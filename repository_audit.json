@@ -1,0 +1,12 @@
+{
+  "repository_folder": "C:\\Users\\18205\\Documents\\Codex\\2026-06-18\\files-mentioned-by-the-user-2026\\outputs\\github_waa_aco_data_repository",
+  "file_count": 32,
+  "total_size_bytes": 3263972,
+  "benchmark_raw_rows": 1260,
+  "benchmark_summary_rows": 42,
+  "ablation_raw_rows": 720,
+  "ablation_summary_rows": 24,
+  "figure_file_count": 11,
+  "smoke_test": "Passed on MATLAB R2025b with one repetition per map and algorithm for benchmark and ablation scripts; publication figure regeneration also passed.",
+  "recommended_repository_name": "WAA-ACO-AGV-Path-Planning-Data"
+}

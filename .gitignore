@@ -1,0 +1,9 @@
+*.asv
+*.m~
+*.tmp
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+outputs/quick_*/
+outputs/*_rerun/
